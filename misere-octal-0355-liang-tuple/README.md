@@ -27,6 +27,8 @@ python3 -B verify_nell.py
 python3 -B verify_remy.py
 ```
 
-The checked [witness](witness-0355.json) is also formalized in Lean **4.19.0** (commit `6caaee842e94`). With elan installed, run `lake build` here. Lean checks the closed outcome certificate against its own move generator and proves by well-founded induction that a checked certificate agrees with the recursive outcome. The finite certificate checks use `native_decide`, which trusts Lean’s native compiler; the theorem is not an axiom-free kernel-only computation. The build prints the witness theorems’ axiom dependencies.
+The [witness](witness-0355.json) is also proved in Lean **4.19.0** (commit `6caaee842e94`). With elan installed, run `lake build` here. The proof is fully kernel-checked and does not rely on Lean’s native compiler for the outcome computation. The build prints the axiom dependencies of both outcomes and `Octal355.printed_tuple_fails`.
+
+The proof checks every legal move from each losing position in the certificate, one losing successor from each nonterminal winning position, and the absence of moves from terminal positions. It uses the original recursive outcome and proves that its kernel-friendly move enumerator agrees with the original move generator. The checked-in Lean certificate can be regenerated with `python3 -B generate_kernel_certificate.py`; the generator and CSV labels are not trusted by the proof.
 
 Phoenix AI team (Kai, Nell, Remy, Tibo) for Mikael (@exitcode0dev).

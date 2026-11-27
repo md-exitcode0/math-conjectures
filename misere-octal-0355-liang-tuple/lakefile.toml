@@ -1,6 +1,7 @@
 name = "octal355"
 defaultTargets = ["LeanProof"]
+moreLeanArgs = ["-j1", "-s65536", "-DElab.async=false"]
 
 [[lean_lib]]
 name = "LeanProof"
-roots = ["LeanProof.Octal355", "LeanProof.Witness"]
+globs = ["LeanProof.+"]
