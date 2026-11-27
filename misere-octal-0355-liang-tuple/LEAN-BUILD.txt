@@ -1,0 +1,5 @@
+ℹ [3/4] Built LeanProof.Witness
+info: ././././LeanProof/Witness.lean:43:0: 'Octal355.original_outcome' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+info: ././././LeanProof/Witness.lean:44:0: 'Octal355.reduced_outcome' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+info: ././././LeanProof/Witness.lean:45:0: 'Octal355.printed_tuple_fails' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+Build completed successfully.

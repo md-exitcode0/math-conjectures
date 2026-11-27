@@ -1,0 +1,6 @@
+name = "octal355"
+defaultTargets = ["LeanProof"]
+
+[[lean_lib]]
+name = "LeanProof"
+roots = ["LeanProof.Octal355", "LeanProof.Witness"]
