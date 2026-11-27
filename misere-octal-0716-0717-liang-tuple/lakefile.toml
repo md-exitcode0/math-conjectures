@@ -1,0 +1,7 @@
+name = "octal716"
+defaultTargets = ["LeanProof"]
+moreLeanArgs = ["-j1", "-s65536", "-DElab.async=false"]
+
+[[lean_lib]]
+name = "LeanProof"
+globs = ["LeanProof.+"]
